@@ -1,0 +1,2567 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOSSA K. Foédéris (EL-BARTO) | Développeur Full-Stack & Cybersécurité – Porto-Novo, Bénin</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <meta name="description" content="Portfolio de DOSSA K. Foédéris (EL-BARTO), Développeur Full-Stack Mobile & Web et Spécialiste Cybersécurité (AppSec & DevSecOps) à Porto-Novo, Bénin. Applications sur-mesure, performantes et sécurisées dès la conception.">
+  <meta name="author" content="DOSSA K. Foédéris">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://foederis-dossa.github.io/portfolio-foederis/">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="DOSSA K. Foédéris (EL-BARTO) | Développeur Full-Stack & Cybersécurité">
+  <meta property="og:description" content="Développeur Full-Stack Mobile & Web • Spécialiste Cybersécurité (AppSec & DevSecOps) à Porto-Novo, Bénin. Des applications sur-mesure, performantes et sécurisées dès la conception.">
+  <meta property="og:url" content="https://foederis-dossa.github.io/portfolio-foederis/">
+  <meta property="og:site_name" content="Portfolio — DOSSA K. Foédéris">
+  <meta property="og:image" content="https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2013.39.16.jpeg">
+  <meta property="og:image:alt" content="Portrait de DOSSA K. Foédéris (EL-BARTO)">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DOSSA K. Foédéris (EL-BARTO) | Développeur Full-Stack & Cybersécurité">
+  <meta name="twitter:description" content="Développeur Full-Stack Mobile & Web • Spécialiste Cybersécurité (AppSec & DevSecOps) à Porto-Novo, Bénin.">
+  <meta name="twitter:image" content="https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2013.39.16.jpeg">
+
+  <!-- JSON-LD Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "DOSSA K. Foédéris",
+    "alternateName": "EL-BARTO",
+    "jobTitle": "Développeur Full-Stack Mobile & Web • Spécialiste Cybersécurité (AppSec & DevSecOps)",
+    "description": "Je conçois des applications mobiles et web sur-mesure, performantes et sécurisées dès la conception, adaptées aux besoins réels de chaque client.",
+    "url": "https://foederis-dossa.github.io/portfolio-foederis/",
+    "image": "https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2013.39.16.jpeg",
+    "email": "mailto:dossafoederis@gmail.com",
+    "telephone": "+2290194101988",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Porto-Novo",
+      "addressCountry": "BJ"
+    },
+    "sameAs": [
+      "github.com/foederis-dossa/foederis-dossa",
+      "https://www.linkedin.com/in/foed%C3%A9ris-dossa-1a1623344"
+    ],
+    "knowsAbout": [
+      "Développement mobile",
+      "Développement web full-stack",
+      "React Native",
+      "TypeScript",
+      "Python",
+      "Cybersécurité",
+      "AppSec",
+      "DevSecOps",
+      "Audit de sécurité",
+      "OWASP"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <style>
+    /* ===========================
+       THEME & RESET
+    =========================== */
+    :root {
+      --bg: #070b14;
+      --bg-elev: #0d1322;
+      --bg-elev-2: #121a2d;
+      --surface: rgba(255,255,255,0.045);
+      --surface-solid: #10182a;
+      --surface-hover: rgba(255,255,255,0.08);
+      --border: rgba(255,255,255,0.10);
+      --border-strong: rgba(255,255,255,0.18);
+      --text: #eef3fb;
+      --text-muted: #9aa7bd;
+      --text-soft: #c7d2e3;
+      --accent: #10b981;
+      --accent-2: #3b82f6;
+      --accent-glow: rgba(16,185,129,0.18);
+      --accent-glow-2: rgba(59,130,246,0.16);
+      --danger: #f87171;
+      --shadow: 0 10px 40px rgba(0,0,0,0.35);
+      --shadow-lg: 0 20px 60px rgba(0,0,0,0.45);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --transition: 280ms cubic-bezier(.2,.8,.2,1);
+      --header-h: 78px;
+      --maxw: 1200px;
+      --grid-line: rgba(255,255,255,0.025);
+      --hero-overlay: radial-gradient(ellipse 80% 60% at 70% 30%, rgba(16,185,129,0.16), transparent 60%),
+                      radial-gradient(ellipse 60% 50% at 20% 70%, rgba(59,130,246,0.14), transparent 60%);
+      --tag-bg: rgba(16,185,129,0.10);
+      --tag-text: #6ee7b7;
+      --tag-border: rgba(16,185,129,0.22);
+      --tag-blue-bg: rgba(59,130,246,0.10);
+      --tag-blue-text: #93c5fd;
+      --tag-blue-border: rgba(59,130,246,0.22);
+      --input-bg: rgba(255,255,255,0.04);
+      --code-bg: rgba(16,185,129,0.08);
+      --modal-backdrop: rgba(4, 7, 14, 0.72);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f5f8fc;
+      --bg-elev: #ffffff;
+      --bg-elev-2: #f0f5fb;
+      --surface: rgba(255,255,255,0.78);
+      --surface-solid: #ffffff;
+      --surface-hover: rgba(255,255,255,0.95);
+      --border: rgba(15, 23, 42, 0.10);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text: #0f1b2d;
+      --text-muted: #52607a;
+      --text-soft: #2f3f5c;
+      --accent: #047857;
+      --accent-2: #1d4ed8;
+      --accent-glow: rgba(5,150,105,0.10);
+      --accent-glow-2: rgba(37,99,235,0.10);
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+      --grid-line: rgba(15,23,42,0.035);
+      --hero-overlay: radial-gradient(ellipse 80% 60% at 70% 30%, rgba(16,185,129,0.13), transparent 60%),
+                      radial-gradient(ellipse 60% 50% at 20% 70%, rgba(59,130,246,0.10), transparent 60%);
+      --tag-bg: rgba(5,150,105,0.08);
+      --tag-text: #047857;
+      --tag-border: rgba(5,150,105,0.22);
+      --tag-blue-bg: rgba(37,99,235,0.08);
+      --tag-blue-text: #1d4ed8;
+      --tag-blue-border: rgba(37,99,235,0.20);
+      --code-bg: rgba(5,150,105,0.08);
+      --modal-backdrop: rgba(15, 23, 42, 0.45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: background-color var(--transition), color var(--transition);
+      min-width: 320px;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    p, h1, h2, h3, h4, h5, h6 { margin: 0; overflow-wrap: break-word; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    code { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; font-size: 0.9em; }
+
+    /* Utility */
+    .container {
+      width: min(100% - 48px, var(--maxw));
+      margin-inline: auto;
+    }
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .section-label::before {
+      content: '';
+      width: 28px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      flex-shrink: 0;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 4.5vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      margin-bottom: 16px;
+      max-width: 800px;
+    }
+    .section-title .grad {
+      background: linear-gradient(135deg, var(--accent) 0%, #34d399 35%, var(--accent-2) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 720px;
+      margin-bottom: 40px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      transition: all var(--transition);
+      white-space: nowrap;
+      position: relative;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #0ea97a);
+      color: #04130f;
+      box-shadow: 0 8px 24px rgba(16,185,129,0.25);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(16,185,129,0.35);
+      filter: saturate(1.05);
+    }
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border-strong);
+      color: var(--text);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .btn-outline:hover {
+      background: var(--surface-hover);
+      border-color: rgba(16,185,129,0.4);
+      transform: translateY(-2px);
+    }
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 0.86rem;
+      border-radius: 10px;
+    }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .btn-sm svg { width: 16px; height: 16px; }
+
+    /* Background ambience */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 70% 70% at 50% 20%, black 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 20%, black 30%, transparent 100%);
+      pointer-events: none;
+    }
+    .bg-glow {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: var(--hero-overlay);
+      pointer-events: none;
+      transition: background var(--transition);
+    }
+    /* ===========================
+       HEADER
+    =========================== */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--header-h);
+      z-index: 500;
+      transition: background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
+      border-bottom: 1px solid transparent;
+    }
+    .site-header.scrolled {
+      background: rgba(7, 11, 20, 0.78);
+      backdrop-filter: saturate(140%) blur(16px);
+      -webkit-backdrop-filter: saturate(140%) blur(16px);
+      border-bottom-color: var(--border);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    }
+    html[data-theme="light"] .site-header.scrolled {
+      background: rgba(245, 248, 252, 0.86);
+    }
+    .nav {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+      flex-shrink: 0;
+      z-index: 5;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(16,185,129,0.22), rgba(59,130,246,0.22));
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: 0 0 0 4px rgba(16,185,129,0.06);
+    }
+    .brand-name { color: var(--text); }
+    .brand-name span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-links a {
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-radius: 10px;
+      transition: all var(--transition);
+    }
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--surface);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: 8px;
+    }
+    .theme-toggle {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: inline-grid;
+      place-items: center;
+      color: var(--text-muted);
+      transition: all var(--transition);
+      flex-shrink: 0;
+    }
+    .theme-toggle:hover {
+      color: var(--accent);
+      border-color: rgba(16,185,129,0.35);
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+    .theme-toggle svg { width: 20px; height: 20px; }
+    .theme-toggle .icon-sun,
+    .theme-toggle .icon-moon { display: none; }
+    html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+    html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: all var(--transition);
+    }
+
+    /* ===========================
+       HERO
+    =========================== */
+    .hero {
+      padding-top: calc(var(--header-h) + 56px);
+      padding-bottom: 72px;
+      position: relative;
+      overflow: clip;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-soft);
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+      max-width: 100%;
+    }
+    .eyebrow .dot {
+      width: 8px;
+      height: 8px;
+      background: #34d399;
+      border-radius: 50%;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 4px rgba(52,211,153,0.15);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 4px rgba(52,211,153,0.15); }
+      50% { box-shadow: 0 0 0 8px rgba(52,211,153,0.08); }
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5.6vw, 3.9rem);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      margin-bottom: 20px;
+      max-width: 760px;
+    }
+    .hero h1 .name-line {
+      display: block;
+    }
+    .hero h1 .grad {
+      background: linear-gradient(135deg, var(--accent) 0%, #5eead4 28%, var(--accent-2) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-title {
+      font-size: clamp(1rem, 2.2vw, 1.28rem);
+      font-weight: 600;
+      color: var(--text-soft);
+      margin-bottom: 20px;
+      line-height: 1.6;
+      max-width: 700px;
+    }
+    .hero-title .sep {
+      color: var(--accent);
+      margin-inline: 8px;
+      opacity: 0.8;
+    }
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+      line-height: 1.8;
+    }
+    .hero-lead strong { color: var(--text-soft); font-weight: 600; }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .meta-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-width: 0;
+    }
+    .meta-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .meta-icon svg { width: 18px; height: 18px; }
+    .meta-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .meta-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .meta-value a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Hero visual */
+    .hero-visual {
+      position: relative;
+      min-width: 0;
+    }
+    .portrait-card {
+      position: relative;
+      padding: 14px;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-lg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      max-width: 520px;
+      margin-inline: auto;
+    }
+    html[data-theme="light"] .portrait-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.72));
+    }
+    .portrait-frame {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(180deg, #162033, #0c1220);
+      border: 1px solid var(--border);
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      filter: saturate(0.92) contrast(1.02) brightness(0.98);
+      transition: transform 700ms ease, filter 500ms ease;
+    }
+    .portrait-card:hover .portrait-frame img {
+      transform: scale(1.015);
+      filter: saturate(1) contrast(1.02) brightness(1);
+    }
+    .portrait-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,11,20,0) 55%, rgba(7,11,20,0.55) 100%),
+                  linear-gradient(135deg, rgba(16,185,129,0.10), transparent 45%);
+      pointer-events: none;
+    }
+    html[data-theme="light"] .portrait-frame::after {
+      background: linear-gradient(180deg, rgba(15,23,42,0) 60%, rgba(15,23,42,0.18) 100%),
+                  linear-gradient(135deg, rgba(16,185,129,0.08), transparent 45%);
+    }
+    .portrait-badge {
+      position: absolute;
+      left: 28px;
+      bottom: 28px;
+      right: 28px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(10, 16, 28, 0.62);
+      border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 2;
+    }
+    html[data-theme="light"] .portrait-badge {
+      background: rgba(255,255,255,0.78);
+      border-color: rgba(15,23,42,0.10);
+    }
+    .portrait-badge .badge-name {
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: #f3f7fb;
+      line-height: 1.25;
+    }
+    html[data-theme="light"] .portrait-badge .badge-name { color: #0f1b2d; }
+    .portrait-badge .badge-role {
+      font-size: 0.74rem;
+      color: #b8c7da;
+      margin-top: 4px;
+      font-weight: 500;
+    }
+    html[data-theme="light"] .portrait-badge .badge-role { color: #52607a; }
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(16,185,129,0.14);
+      border: 1px solid rgba(16,185,129,0.28);
+      color: #6ee7b7;
+      font-size: 0.72rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    html[data-theme="light"] .badge-status { color: #047857; }
+    .badge-status .dot {
+      width: 7px; height: 7px; border-radius: 50%; background: #34d399;
+      box-shadow: 0 0 0 4px rgba(52,211,153,0.14);
+    }
+    .float-card {
+      position: absolute;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 3;
+    }
+    .float-card.top-right {
+      top: 28px;
+      right: -14px;
+    }
+    .float-card.bottom-left {
+      bottom: 110px;
+      left: -18px;
+    }
+    .float-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: block;
+    }
+    .float-value {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .float-value .ic { color: var(--accent); display: inline-flex; }
+    .float-value .ic svg { width: 16px; height: 16px; }
+    /* ===========================
+       ABOUT
+    =========================== */
+    .section {
+      padding: 88px 0;
+      position: relative;
+    }
+    .section-alt {
+      background: linear-gradient(180deg, var(--bg-elev) 0%, var(--bg) 100%);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .about-visual {
+      position: relative;
+      min-width: 0;
+    }
+    .about-photo-wrap {
+      border-radius: 24px;
+      padding: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      max-width: 480px;
+      margin-inline: auto;
+    }
+    .about-photo {
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #131b2b;
+      border: 1px solid var(--border);
+    }
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      filter: saturate(0.9) contrast(1.02);
+      transition: transform 700ms ease;
+    }
+    .about-photo-wrap:hover .about-photo img { transform: scale(1.015); }
+    .about-experience {
+      position: absolute;
+      right: -10px;
+      bottom: 28px;
+      padding: 16px 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent), #0ea97a);
+      color: #042016;
+      box-shadow: 0 14px 30px rgba(16,185,129,0.28);
+      min-width: 170px;
+    }
+    .about-experience .big {
+      font-size: 1.5rem;
+      font-weight: 800;
+      line-height: 1;
+      display: block;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+    .about-experience .small {
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .about-content { min-width: 0; }
+    .about-text {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 18px;
+      line-height: 1.85;
+    }
+    .about-text strong { color: var(--text); }
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 28px 0 30px;
+    }
+    .point {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      min-width: 0;
+    }
+    .point-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--tag-bg);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .point-icon svg { width: 18px; height: 18px; }
+    .point h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+    .point p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .about-signature {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .sig-item { min-width: 0; }
+    .sig-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .sig-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .sig-value a { color: var(--accent); }
+    .sig-value a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ===========================
+       SKILLS STRIP
+    =========================== */
+    .skills-strip {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 12px;
+    }
+    .skills-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-right: 8px;
+      white-space: nowrap;
+    }
+    .skill-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      white-space: nowrap;
+    }
+    .skill-pill .p-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .skill-pill.alt .p-dot { background: var(--accent-2); }
+    /* ===========================
+       PROJECTS
+    =========================== */
+    .projects-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .projects-head .section-desc { margin-bottom: 0; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .filter-btn {
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 700;
+      transition: all var(--transition);
+    }
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+    .filter-btn.active {
+      background: linear-gradient(135deg, rgba(16,185,129,0.18), rgba(59,130,246,0.12));
+      border-color: rgba(16,185,129,0.45);
+      color: var(--text);
+      box-shadow: 0 0 0 3px rgba(16,185,129,0.08);
+    }
+    .filter-count {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 0.75rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      color: inherit;
+    }
+    html[data-theme="light"] .filter-count { background: rgba(15,23,42,0.06); }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition), opacity var(--transition);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(16,185,129,0.28);
+    }
+    .project-card.is-hidden { display: none; }
+    .project-cover {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(180deg, #121b2d, #0b1120);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    html[data-theme="light"] .project-cover {
+      background: linear-gradient(180deg, #eaf1f9, #dde8f5);
+    }
+    .project-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      border-radius: 8px;
+      filter: saturate(0.92) contrast(1.02);
+      transition: transform 500ms ease, filter 400ms ease;
+    }
+    .project-card:hover .project-cover img {
+      transform: scale(1.02);
+      filter: saturate(1) contrast(1.02);
+    }
+    .project-cover .cover-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 12px;
+      color: var(--text-muted);
+      padding: 24px;
+      text-align: center;
+      border-radius: 12px;
+      background:
+        radial-gradient(ellipse 60% 60% at 30% 30%, rgba(16,185,129,0.16), transparent 70%),
+        radial-gradient(ellipse 50% 50% at 75% 70%, rgba(59,130,246,0.14), transparent 70%),
+        linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border: 1px dashed var(--border);
+      min-height: 180px;
+    }
+    .cover-fallback .fb-icon {
+      width: 54px; height: 54px;
+      border-radius: 16px;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+    }
+    .cover-fallback .fb-icon svg { width: 26px; height: 26px; }
+    .cover-fallback .fb-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-soft);
+    }
+    .cover-fallback .fb-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .project-category {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid transparent;
+    }
+    .project-category.dev {
+      background: rgba(59,130,246,0.18);
+      color: #bfdbfe;
+      border-color: rgba(59,130,246,0.28);
+    }
+    html[data-theme="light"] .project-category.dev { color: #1d4ed8; background: rgba(59,130,246,0.12); }
+    .project-category.sec {
+      background: rgba(16,185,129,0.18);
+      color: #a7f3d0;
+      border-color: rgba(16,185,129,0.28);
+    }
+    html[data-theme="light"] .project-category.sec { color: #047857; background: rgba(16,185,129,0.12); }
+    .project-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+    }
+    .project-title {
+      font-size: 1.18rem;
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+      flex-grow: 1;
+    }
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      border: 1px solid var(--tag-border);
+      white-space: nowrap;
+    }
+    .tag.blue {
+      background: var(--tag-blue-bg);
+      color: var(--tag-blue-text);
+      border-color: var(--tag-blue-border);
+    }
+    .tag.neutral {
+      background: rgba(148,163,184,0.10);
+      color: var(--text-soft);
+      border-color: var(--border);
+    }
+    .project-actions {
+      margin-top: 4px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .project-actions .btn { width: 100%; justify-content: center; }
+    /* ===========================
+       MODAL
+    =========================== */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 800;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .modal.open { display: flex; }
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: var(--modal-backdrop);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+    .modal-panel {
+      position: relative;
+      width: min(100%, 1120px);
+      max-height: calc(100vh - 48px);
+      overflow: auto;
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      box-shadow: var(--shadow-lg);
+      padding: 28px;
+      animation: modalIn 260ms ease-out;
+      scrollbar-width: thin;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(16px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      margin-left: auto;
+      float: right;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      z-index: 5;
+      transition: all var(--transition);
+    }
+    .modal-close:hover {
+      background: var(--surface-hover);
+      border-color: rgba(248,113,113,0.4);
+      color: #f87171;
+    }
+    .modal-close svg { width: 20px; height: 20px; }
+    .modal-header {
+      padding-right: 56px;
+      margin-bottom: 24px;
+    }
+    .modal-type {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .modal-type .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+    .modal-title {
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .modal-desc {
+      color: var(--text-muted);
+      line-height: 1.8;
+      max-width: 900px;
+      font-size: 0.96rem;
+    }
+    .modal-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.9fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .modal-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+    .gallery-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      min-width: 0;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .gallery-item:hover {
+      border-color: rgba(16,185,129,0.35);
+      transform: translateY(-2px);
+    }
+    .gallery-media {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 180px;
+      cursor: zoom-in;
+    }
+    .gallery-media img {
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+      margin-inline: auto;
+    }
+    /* Portrait/mobile screenshots: don't let them be tiny, but keep them contained */
+    .gallery-item.portrait .gallery-media img {
+      max-height: 560px;
+      width: auto;
+      max-width: 100%;
+    }
+    .gallery-caption {
+      padding: 10px 12px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      line-height: 1.5;
+      word-break: break-word;
+    }
+    .gallery-caption strong { color: var(--text-soft); font-weight: 600; }
+    .modal-side {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 0;
+    }
+    .side-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .side-card h4 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .side-card h4::before {
+      content: '';
+      width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+      flex-shrink: 0;
+    }
+    .detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .detail-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      line-height: 1.7;
+    }
+    .detail-list li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .modal-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .side-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .side-actions .btn { width: 100%; justify-content: center; }
+    .side-note {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      padding: 0 4px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(3, 6, 12, 0.88);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: min(100%, 1400px);
+      max-height: calc(100vh - 100px);
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      background: #0a0f1a;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .lightbox-close:hover { background: rgba(255,255,255,0.16); }
+    .lightbox-close svg { width: 22px; height: 22px; }
+    .lightbox-caption {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      padding: 10px 16px;
+      background: rgba(10,15,26,0.75);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: #e5edf8;
+      font-size: 0.82rem;
+      border-radius: 10px;
+      max-width: min(90vw, 800px);
+      text-align: center;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    /* ===========================
+       CONTACT / CTA
+    =========================== */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: stretch;
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .contact-card h3 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+    .contact-card > p {
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      max-width: 520px;
+    }
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+      min-width: 0;
+    }
+    html[data-theme="light"] .contact-item { background: rgba(15,23,42,0.02); }
+    .contact-item:hover {
+      border-color: rgba(16,185,129,0.3);
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--tag-bg);
+      color: var(--accent);
+      border: 1px solid var(--tag-border);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .contact-icon svg { width: 20px; height: 20px; }
+    .contact-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .contact-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+      line-height: 1.45;
+    }
+    .contact-cta {
+      background: linear-gradient(180deg, rgba(16,185,129,0.10), rgba(59,130,246,0.06));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-cta::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(16,185,129,0.22), transparent 68%);
+      pointer-events: none;
+    }
+    .contact-cta .kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .contact-cta h3 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      line-height: 1.25;
+      font-weight: 800;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+    .contact-cta p {
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      max-width: 520px;
+    }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    .site-footer {
+      padding: 34px 0 44px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-brand {
+      max-width: 420px;
+    }
+    .footer-brand .brand {
+      margin-bottom: 12px;
+    }
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.75;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      align-items: center;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 0;
+      transition: color var(--transition);
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+    .footer-bottom .mono { font-family: 'JetBrains Mono', monospace; color: var(--accent); }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 1120px) {
+      .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .float-card.top-right { right: -4px; }
+      .float-card.bottom-left { left: -4px; }
+    }
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .contact-wrap,
+      .modal-layout {
+        grid-template-columns: 1fr;
+      }
+      .hero-visual { order: -1; max-width: 560px; margin-inline: auto; width: 100%; }
+      .about-visual { max-width: 520px; margin-inline: auto; width: 100%; }
+      .hero { padding-top: calc(var(--header-h) + 36px); padding-bottom: 56px; }
+      .modal-layout { gap: 22px; }
+    }
+    @media (max-width: 820px) {
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 12px;
+        right: 12px;
+        background: var(--bg-elev);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 14px;
+        box-shadow: var(--shadow-lg);
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 10px; }
+      .nav-actions {
+        margin-left: 0;
+        padding-top: 10px;
+        margin-top: 6px;
+        border-top: 1px solid var(--border);
+        justify-content: space-between;
+      }
+      .about-points { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 40px, var(--maxw)); }
+      .section { padding: 68px 0; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: clamp(1.9rem, 9vw, 3rem); }
+      .hero-cta { flex-direction: column; align-items: stretch; }
+      .hero-cta .btn { justify-content: center; }
+      .portrait-badge { left: 18px; right: 18px; bottom: 18px; padding: 12px 14px; flex-direction: column; align-items: flex-start; }
+      .float-card { display: none; }
+      .about-experience { right: 8px; bottom: -14px; }
+      .about-visual { margin-bottom: 10px; }
+      .contact-card, .contact-cta { padding: 24px; }
+      .modal { padding: 12px; }
+      .modal-panel { padding: 20px; border-radius: 20px; max-height: calc(100vh - 24px); }
+      .modal-header { padding-right: 48px; }
+      .gallery-media img { max-height: 420px; }
+      .gallery-item.portrait .gallery-media img { max-height: 480px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 420px) {
+      .brand-name .hide-sm { display: none; }
+      .btn { white-space: normal; text-align: center; }
+      .modal-gallery { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">EL<span>-BARTO</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le thème clair/sombre" title="Changer de thème">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2.5M12 19.5V22M4.22 4.22l1.77 1.77M17.01 17.01l1.77 1.77M2 12h2.5M19.5 12H22M4.22 19.78l1.77-1.77M17.01 6.99l1.77-1.77"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3c.2 0 .4 0 .6.02A7 7 0 0 0 21 12.17c0 .21.01.41 0 .62Z"></path>
+            </svg>
+          </button>
+          <a class="btn btn-primary btn-sm" href="https://wa.me/2290194101988?text=Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20d%C3%A9couvert%20votre%20portfolio%20et%20je%20souhaite%20%C3%A9changer%20avec%20vous." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Discutons
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- ==================== HERO ==================== -->
+  <main id="accueil" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          Disponible pour des missions &amp; collaborations
+        </p>
+
+        <h1>
+          <span class="name-line">DOSSA K. Foédéris</span>
+          <span class="name-line grad">(EL-BARTO)</span>
+        </h1>
+
+        <p class="hero-title">
+          Développeur Full-Stack Mobile &amp; Web
+          <span class="sep" aria-hidden="true">•</span>
+          Spécialiste Cybersécurité <span style="color:var(--text-muted); font-weight:500;">(AppSec &amp; DevSecOps)</span>
+        </p>
+
+        <p class="hero-lead">
+          <strong>«&nbsp;Je conçois des applications mobiles et web sur-mesure, performantes et sécurisées dès la conception, adaptées aux besoins réels de chaque client.&nbsp;»</strong>
+          <br>
+          <span style="display:inline-block; margin-top:10px; color:var(--accent); font-weight:600;">Toujours atteindre ses objectifs.</span>
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://wa.me/2290194101988?text=Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20d%C3%A9couvert%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d%E2%80%99un%20projet." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Me contacter sur WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#projets">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            Voir mes projets
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <div class="meta-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="meta-label">Localisation</span>
+              <span class="meta-value">Porto-Novo, Bénin</span>
+            </div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-5"/></svg>
+            </div>
+            <div>
+              <span class="meta-label">Approche</span>
+              <span class="meta-value">Security by Design</span>
+            </div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </div>
+            <div>
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Mobile, Web &amp; Audit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <img src="images/WhatsApp%20Image%202026-12-28%20at%2013.39.16.jpeg" alt="Portrait de DOSSA K. Foédéris (EL-BARTO), développeur full-stack et spécialiste cybersécurité à Porto-Novo" width="1080" height="1414" fetchpriority="high" decoding="async">
+          </div>
+          <div class="portrait-badge">
+            <div>
+              <p class="badge-name">DOSSA K. Foédéris</p>
+              <p class="badge-role">Alias EL-BARTO • Porto-Novo, Bénin</p>
+            </div>
+            <span class="badge-status"><span class="dot" aria-hidden="true"></span>Disponible</span>
+          </div>
+        </div>
+
+        <div class="float-card top-right" aria-hidden="true">
+          <span class="float-label">Spécialité</span>
+          <span class="float-value">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/></svg></span>
+            AppSec &amp; DevSecOps
+          </span>
+        </div>
+        <div class="float-card bottom-left" aria-hidden="true">
+          <span class="float-label">Mindset</span>
+          <span class="float-value">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg></span>
+            Toujours atteindre ses objectifs
+          </span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- ==================== SKILLS STRIP ==================== -->
+  <div class="skills-strip" aria-label="Technologies et domaines">
+    <div class="container skills-wrap">
+      <span class="skills-label">Stack &amp; focus</span>
+      <span class="skill-pill"><span class="p-dot" aria-hidden="true"></span>React Native</span>
+      <span class="skill-pill"><span class="p-dot" aria-hidden="true"></span>TypeScript</span>
+      <span class="skill-pill"><span class="p-dot" aria-hidden="true"></span>Web Full-Stack</span>
+      <span class="skill-pill alt"><span class="p-dot" aria-hidden="true"></span>Python</span>
+      <span class="skill-pill alt"><span class="p-dot" aria-hidden="true"></span>AppSec</span>
+      <span class="skill-pill alt"><span class="p-dot" aria-hidden="true"></span>DevSecOps</span>
+      <span class="skill-pill alt"><span class="p-dot" aria-hidden="true"></span>Audit OWASP</span>
+    </div>
+  </div>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section section-alt" id="apropos" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-photo-wrap">
+          <div class="about-photo">
+            <img src="images/WhatsApp%20Image%202026-12-28%20at%2013.39.16%281%29.jpeg" alt="Photo de DOSSA K. Foédéris, alias EL-BARTO" width="810" height="1080" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="about-experience">
+          <span class="big">Secure</span>
+          <span class="small">by Design,<br>du code au déploiement.</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="section-label">À propos &amp; Vision</p>
+        <h2 class="section-title" id="about-title">Construire utile. <span class="grad">Sécuriser durablement.</span></h2>
+        <p class="about-text">
+          Je suis <strong>DOSSA K. Foédéris</strong>, aussi connu sous le nom de <strong>EL-BARTO</strong>, développeur full-stack mobile &amp; web basé à <strong>Porto-Novo, Bénin</strong>. J’aide les particuliers et les entreprises à transformer un besoin réel en produit fiable, performant et prêt pour le terrain.
+        </p>
+        <p class="about-text">
+          Ma différence : j’intègre la <strong>cybersécurité dès la conception</strong>. Du développement d’applications métier à l’audit de sécurité, je conçois des solutions qui ne se contentent pas de fonctionner — elles protègent aussi les données, les utilisateurs et la confiance.
+        </p>
+
+        <div class="about-points">
+          <div class="point">
+            <div class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/></svg>
+            </div>
+            <div>
+              <h3>Sur-mesure</h3>
+              <p>Des solutions adaptées au besoin réel, pas des modèles génériques.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div>
+              <h3>Performance</h3>
+              <p>Des applications rapides, fluides et utiles au quotidien.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-5"/></svg>
+            </div>
+            <div>
+              <h3>Sécurité intégrée</h3>
+              <p>AppSec &amp; DevSecOps dès la conception, pas en après-coup.</p>
+            </div>
+          </div>
+          <div class="point">
+            <div class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <div>
+              <h3>Orienté résultats</h3>
+              <p>Une obsession claire : toujours atteindre ses objectifs.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-signature">
+          <div class="sig-item">
+            <span class="sig-label">Nom</span>
+            <span class="sig-value">DOSSA K. Foédéris</span>
+          </div>
+          <div class="sig-item">
+            <span class="sig-label">Alias</span>
+            <span class="sig-value">EL-BARTO</span>
+          </div>
+          <div class="sig-item">
+            <span class="sig-label">Basé à</span>
+            <span class="sig-value">Porto-Novo, Bénin</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="section" id="projets" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="projects-head">
+        <div>
+          <p class="section-label">Projets &amp; preuves</p>
+          <h2 class="section-title" id="projects-title">Des solutions réelles, <span class="grad">prouvées par les faits.</span></h2>
+          <p class="section-desc">Chaque projet ci-dessous est appuyé par de vraies captures. Explorez les filtres et ouvrez les preuves pour voir les détails techniques.</p>
+        </div>
+      </div>
+
+      <div class="filters" aria-label="Filtrer les projets">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous <span class="filter-count" id="count-all">(5)</span></button>
+        <button class="filter-btn" data-filter="dev" aria-pressed="false">Développement Mobile <span class="filter-count" id="count-dev">(1)</span></button>
+        <button class="filter-btn" data-filter="sec" aria-pressed="false">Cybersécurité &amp; Audit <span class="filter-count" id="count-sec">(4)</span></button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Project 1: GestPro -->
+        <article class="project-card" data-category="dev" data-project="gestpro">
+          <div class="project-cover">
+            <span class="project-category dev">Développement Mobile</span>
+            <img src="images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%282%29.jpeg" alt="GestPro — caisse boutique, vente, bénéfice net et suivi du stock" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">GestPro</h3>
+            <p class="project-desc">Application Android de gestion commerciale : boutique, stock par catégories, calcul automatique des bénéfices nets, alertes de stock critique et génération de reçus image prêts à partager sur WhatsApp.</p>
+            <div class="project-tags">
+              <span class="tag blue">TypeScript</span>
+              <span class="tag blue">React Native</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-open" data-project="gestpro">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                Voir les preuves &amp; captures
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: AppSec GestPro -->
+        <article class="project-card" data-category="sec" data-project="appsec-gestpro">
+          <div class="project-cover">
+            <span class="project-category sec">Cybersécurité &amp; Audit</span>
+            <img src="images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-31-09.png" alt="Preuve source du durcissement AppSec de GestPro (PIN haché, journal d'audit)" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Durcissement AppSec &amp; Anti-Fraude (GestPro)</h3>
+            <p class="project-desc">Sécurisation de GestPro : stockage cryptographique des PIN (SHA-256 + sel aléatoire), contrôle d'accès par rôles (RBAC Patron/Employé), journal d'audit inviolable et règles Firestore strictes.</p>
+            <div class="project-tags">
+              <span class="tag">SHA-256 + Sel</span>
+              <span class="tag">RBAC</span>
+              <span class="tag">Audit Log</span>
+              <span class="tag blue">Firebase Rules</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-open" data-project="appsec-gestpro">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                Voir les preuves &amp; captures
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: WebAuditSec -->
+        <article class="project-card" data-category="sec" data-project="webauditsec">
+          <div class="project-cover">
+            <span class="project-category sec">Cybersécurité &amp; Audit</span>
+            <img src="images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-16-18.png" alt="WebAuditSec — scan de sécurité github.com, en-têtes HTTP et score 80/100" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">WebAuditSec (Python)</h3>
+            <p class="project-desc">Scanner CLI automatisé qui vérifie la validité SSL/TLS, les en-têtes HTTP de sécurité (CSP, HSTS, X-Frame-Options, etc.) et calcule un score de sécurité sur 100.</p>
+            <div class="project-tags">
+              <span class="tag blue">Python</span>
+              <span class="tag">CLI</span>
+              <span class="tag">SSL/TLS</span>
+              <span class="tag">OWASP Headers</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-open" data-project="webauditsec">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                Voir les preuves &amp; captures
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: SecretGuard -->
+        <article class="project-card" data-category="sec" data-project="secretguard">
+          <div class="project-cover">
+            <span class="project-category sec">Cybersécurité &amp; Audit</span>
+            <img src="images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-20-41.png" alt="SecretGuard — hook pre-commit bloquant une clé API Firebase" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">SecretGuard (Python / DevSecOps)</h3>
+            <p class="project-desc">Hook Git <code>pre-commit</code> qui bloque automatiquement tout commit contenant une clé API (Firebase, AWS, OpenAI, etc.) ou une clé privée, avant qu'elle n'atteigne le dépôt.</p>
+            <div class="project-tags">
+              <span class="tag blue">Python</span>
+              <span class="tag">Git Hooks</span>
+              <span class="tag">DevSecOps</span>
+              <span class="tag">Secret Scanning</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-open" data-project="secretguard">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                Voir les preuves &amp; captures
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Pentest OWASP -->
+        <article class="project-card" data-category="sec" data-project="pentest-owasp">
+          <div class="project-cover">
+            <span class="project-category sec">Cybersécurité &amp; Audit</span>
+            <img src="images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2014-04-25.png" alt="Capture d'un audit pentest OWASP en laboratoire" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Audit Pentest &amp; Remédiation OWASP</h3>
+            <p class="project-desc">Exploitation contrôlée sur laboratoire vulnérable (Injection SQL &amp; XSS Réfléchi), suivie d'un rapport d'audit complet avec preuves, impact et correctifs de code sécurisé.</p>
+            <div class="project-tags">
+              <span class="tag">OWASP</span>
+              <span class="tag">SQL Injection</span>
+              <span class="tag">XSS</span>
+              <span class="tag blue">Remédiation</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm project-open" data-project="pentest-owasp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                Voir les preuves &amp; captures
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title" id="contact-title">Un projet en tête ? <span class="grad">Construisons-le proprement.</span></h2>
+      <p class="section-desc">Besoin d'une application mobile/web, d'un renfort sécurité ou d'un audit ? Je suis disponible pour échanger sur votre besoin et proposer une solution adaptée.</p>
+
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>Coordonnées directes</h3>
+          <p>Le moyen le plus rapide pour me joindre : WhatsApp. Vous pouvez aussi passer par email ou consulter mes profils.</p>
+
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:dossafoederis@gmail.com">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z" fill="none" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">dossafoederis@gmail.com</span>
+              </div>
+            </a>
+
+            <a class="contact-item" href="https://wa.me/2290194101988" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">+229 01 94 10 19 88</span>
+              </div>
+            </a>
+
+            <a class="contact-item" href="github.com/foederis-dossa/foederis-dossa" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/foederis-dossa</span>
+              </div>
+            </a>
+
+            <a class="contact-item" href="https://www.linkedin.com/in/foed%C3%A9ris-dossa-1a1623344" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Foédéris Dossa</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-cta">
+          <span class="kicker">&gt;_ prêt à collaborer</span>
+          <h3>Donnez vie à un produit <span class="grad">solide et sécurisé.</span></h3>
+          <p>
+            Que ce soit pour une application de gestion, un produit mobile, un site web ou un besoin en sécurité applicative, je vous accompagne avec une approche pragmatique : comprendre le besoin, construire proprement, sécuriser intelligemment.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://wa.me/2290194101988?text=Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20un%20projet%20et%20je%20souhaite%20en%20discuter%20avec%20vous." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Démarrer une discussion
+            </a>
+            <a class="btn btn-outline" href="mailto:dossafoederis@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+              Envoyer un email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark">&lt;/&gt;</span>
+            <span class="brand-name">DOSSA K. <span>Foédéris</span></span>
+          </div>
+          <p>Développeur Full-Stack Mobile &amp; Web • Spécialiste Cybersécurité (AppSec &amp; DevSecOps).<br>Basé à Porto-Novo, Bénin.</p>
+        </div>
+        <div class="footer-links" aria-label="Liens rapides">
+          <a href="#apropos">À propos</a>
+          <a href="#projets">Projets</a>
+          <a href="#contact">Contact</a>
+          <a href="github.com/foederis-dossa/foederis-dossa" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/foed%C3%A9ris-dossa-1a1623344" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> DOSSA K. Foédéris (EL-BARTO). Tous droits réservés.</p>
+        <p class="mono">Construire. Sécuriser. Performer.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT MODAL ==================== -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="modal-header">
+        <p class="modal-type"><span class="dot" aria-hidden="true"></span><span id="modal-type">Projet</span></p>
+        <h3 class="modal-title" id="modal-title">Titre du projet</h3>
+        <p class="modal-desc" id="modal-desc"></p>
+      </div>
+      <div class="modal-layout">
+        <div>
+          <div class="modal-gallery" id="modal-gallery">
+            <!-- Gallery injected by JS -->
+          </div>
+        </div>
+        <div class="modal-side">
+          <div class="side-card">
+            <h4>Points clés</h4>
+            <ul class="detail-list" id="modal-details"></ul>
+          </div>
+          <div class="side-card">
+            <h4>Stack &amp; compétences</h4>
+            <div class="modal-tags" id="modal-tags"></div>
+          </div>
+          <div class="side-card">
+            <h4>Intéressé par ce projet ?</h4>
+            <div class="side-actions">
+              <a class="btn btn-primary" id="modal-whatsapp" href="https://wa.me/2290194101988" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Demander une démo sur WhatsApp
+              </a>
+              <a class="btn btn-outline" href="#contact" id="modal-contact-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z" fill="none" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+                Passer par le contact
+              </a>
+            </div>
+            <p class="side-note" style="margin-top:14px;">Démo présentée en direct sur demande. Aucun téléchargement d'APK public n'est fourni.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Aperçu de l'image">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fermer l'aperçu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <img id="lightbox-img" src="" alt="Aperçu capture">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+  <script>
+    // ===========================
+    // DATA — Projets & captures
+    // ===========================
+    const PROJECTS = {
+      "gestpro": {
+        type: "Développement Mobile",
+        category: "dev",
+        title: "GestPro",
+        description: "Application Android de gestion commerciale pensée pour les boutiques et petites activités. GestPro centralise la gestion des produits et du stock par catégories, calcule automatiquement les bénéfices nets, alerte en cas de stock critique et génère des reçus image prêts à partager sur WhatsApp. L'objectif : simplifier la gestion quotidienne avec un outil mobile fiable, rapide et adapté au terrain.",
+        details: [
+          "Gestion de boutique et organisation du stock par catégories.",
+          "Calcul automatique des bénéfices nets pour un suivi clair de l'activité.",
+          "Alertes de stock critique pour éviter les ruptures.",
+          "Génération de reçus image prêts à partager via WhatsApp.",
+          "Base locale SQLite pour la réactivité, avec intégration Firebase.",
+          "Interface mobile pensée pour un usage réel, simple et efficace."
+        ],
+        tags: ["TypeScript", "React Native", "SQLite", "Firebase", "Android", "Gestion commerciale"],
+        whatsapp: "Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20vu%20votre%20projet%20GestPro%20sur%20votre%20portfolio.%20Je%20souhaite%20en%20savoir%20plus%20et%20demander%20une%20d%C3%A9mo.",
+        gallery: [
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18.jpeg", caption: "Inscription Patron — identité de la boutique, numéro personnel et récupération hors-ligne (1/6)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%281%29.jpeg", caption: "Inscription Patron — codes PIN 4 chiffres, rôles Accès complet / restreint et code de secours maître (2/6)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%282%29.jpeg", caption: "Caisse Boutique — vente, calcul automatique du bénéfice net et alerte stock critique (3/6)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%283%29.jpeg", caption: "Aperçu du reçu image (RECU #014563) et partage direct sur WhatsApp (4/6)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%284%29.jpeg", caption: "Bilans & Statistiques — chiffre d'affaires, bénéfice net réel, valeur du stock et point du jour (5/6)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.19.jpeg", caption: "Sécurité & Codes PIN — modification PIN Patron et réinitialisation PIN Employé (6/6)" }
+        ]
+      },
+      "appsec-gestpro": {
+        type: "Cybersécurité & Audit",
+        category: "sec",
+        title: "Durcissement AppSec & Anti-Fraude (GestPro)",
+        description: "Audit et durcissement sécuritaire de l'application GestPro avec une approche Security by Design. L'objectif : protéger les accès, les données sensibles et les opérations critiques contre les abus et la fraude, tout en gardant une expérience utilisateur fluide.",
+        details: [
+          "Stockage cryptographique des PIN avec hachage SHA-256 + sel aléatoire.",
+          "Contrôle d'accès par rôles (RBAC) : séparation des privilèges Patron / Employé.",
+          "Journal d'audit inviolable pour tracer les actions sensibles.",
+          "Règles Firestore strictes pour limiter les accès côté backend.",
+          "Réduction de la surface d'abus : principe du moindre privilège et contrôles côté serveur.",
+          "Approche orientée prévention de la fraude et protection des données métier."
+        ],
+        tags: ["AppSec", "SHA-256", "Salage", "RBAC", "Audit Log", "Firebase Rules", "Anti-Fraude"],
+        whatsapp: "Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20vu%20votre%20travail%20de%20durcissement%20AppSec%20sur%20GestPro.%20Je%20souhaite%20discuter%20d%E2%80%99un%20besoin%20similaire.",
+        gallery: [
+          { src: "images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-31-09.png", caption: "Preuve dans le code source GestPro : hachage PIN (digestStringAsync), journal d'audit et règles de sécurité (1/3)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.19.jpeg", caption: "Sécurité & Codes PIN : modification avec ancien PIN Patron et réinitialisation contrôlée du PIN Employé (2/3)" },
+          { src: "images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%281%29.jpeg", caption: "Séparation RBAC Patron / Employé et code de secours maître 8 chiffres 100 % hors-ligne (3/3)" }
+        ]
+      },
+      "webauditsec": {
+        type: "Cybersécurité & Audit",
+        category: "sec",
+        title: "WebAuditSec (Python)",
+        description: "Outil CLI en Python conçu pour auditer rapidement la posture de sécurité d'une cible web. Il vérifie la validité SSL/TLS, analyse les en-têtes HTTP de sécurité essentiels et produit un score global sur 100 pour aider à prioriser les corrections.",
+        details: [
+          "Vérification de la validité et de la configuration SSL/TLS.",
+          "Analyse des en-têtes de sécurité : CSP, HSTS, X-Frame-Options, etc.",
+          "Calcul d'un score de sécurité sur 100 pour une lecture rapide.",
+          "Sortie CLI claire pour identifier les manques et bonnes pratiques.",
+          "Automatisation utile pour les contrôles de base avant mise en production.",
+          "Approche pragmatique orientée hygiène sécurité web."
+        ],
+        tags: ["Python", "CLI", "SSL/TLS", "CSP", "HSTS", "X-Frame-Options", "Security Headers"],
+        whatsapp: "Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20vu%20votre%20outil%20WebAuditSec.%20Je%20souhaite%20en%20savoir%20plus%20ou%20demander%20une%20d%C3%A9mo.",
+        gallery: [
+          { src: "images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-16-18.png", caption: "WebAuditSec — audit de github.com : SSL/TLS Let's Encrypt, HSTS, CSP, X-Frame-Options, score 80/100 (1/2)" },
+          { src: "images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-18-35.png", caption: "WebAuditSec — audit de mozilla.org : SSL/TLS Google Trust Services, en-têtes HTTP et score 80/100 (2/2)" }
+        ]
+      },
+      "secretguard": {
+        type: "Cybersécurité & Audit",
+        category: "sec",
+        title: "SecretGuard (Python / DevSecOps)",
+        description: "Outil DevSecOps basé sur un hook Git pre-commit qui empêche l'introduction accidentelle de secrets dans un dépôt. Il analyse les changements avant le commit et bloque automatiquement la fuite de clés sensibles.",
+        details: [
+          "Hook Git pre-commit intégré au workflow de développement.",
+          "Détection de clés API sensibles (Firebase, AWS, OpenAI, etc.) et de clés privées.",
+          "Blocage automatique du commit avant toute fuite vers le dépôt.",
+          "Réduction du risque d'exposition de secrets dans l'historique Git.",
+          "Approche DevSecOps : la sécurité s'exécute au plus tôt, côté développeur.",
+          "Simple à intégrer dans un projet existant."
+        ],
+        tags: ["Python", "DevSecOps", "Git Hooks", "pre-commit", "Secret Scanning", "Sécurité CI/CD"],
+        whatsapp: "Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20vu%20votre%20outil%20SecretGuard.%20Je%20souhaite%20en%20savoir%20plus%20ou%20demander%20une%20d%C3%A9mo.",
+        gallery: [
+          { src: "images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-20-41.png", caption: "Hook Git pre-commit : « COMMIT BLOQUÉ : 1 FUITE(S) DE SECRET DÉTECTÉE(S) » — clé API Google/Firebase dans config_test.py" }
+        ]
+      },
+      "pentest-owasp": {
+        type: "Cybersécurité & Audit",
+        category: "sec",
+        title: "Audit Pentest & Remédiation OWASP",
+        description: "Mission d'audit en laboratoire vulnérable : exploitation contrôlée de failles web (Injection SQL & XSS Réfléchi), puis rédaction d'un rapport d'audit complet incluant preuves, analyse d'impact et correctifs de code sécurisé.",
+        details: [
+          "Exploitation contrôlée d'une Injection SQL en environnement de laboratoire.",
+          "Exploitation contrôlée d'une vulnérabilité XSS Réfléchi.",
+          "Collecte de preuves techniques pour documenter chaque faille.",
+          "Analyse d'impact et niveau de risque orientés métier.",
+          "Proposition de correctifs concrets et exemples de code sécurisé.",
+          "Approche offensive + défensive alignée sur les bonnes pratiques OWASP."
+        ],
+        tags: ["OWASP", "Pentest", "SQL Injection", "XSS Réfléchi", "Rapport d'audit", "Remédiation"],
+        whatsapp: "Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20j%E2%80%99ai%20vu%20votre%20audit%20Pentest%20OWASP.%20Je%20souhaite%20discuter%20d%E2%80%99un%20besoin%20en%20audit%20ou%20s%C3%A9curisation.",
+        gallery: [
+          { src: "images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2014-04-25.png", caption: "Laboratoire OWASP local (127.0.0.1:5050) : exploitation SQLi « ' OR '1'='1'-- » obtenant une session Patron" }
+        ]
+      }
+    };
+    // ===========================
+    // UTILITIES
+    // ===========================
+    const $ = (s, ctx = document) => ctx.querySelector(s);
+    const $$ = (s, ctx = document) => Array.from(ctx.querySelectorAll(s));
+
+    // Year
+    $('#year').textContent = new Date().getFullYear();
+
+    // ===========================
+    // HEADER / MOBILE MENU
+    // ===========================
+    const header = $('#site-header');
+    const menuToggle = $('#menu-toggle');
+    const navLinks = $('#nav-links');
+
+    function onScroll() {
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Fermer le menu' : 'Ouvrir le menu');
+    });
+
+    $$('.nav-link', navLinks).forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+      });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!navLinks.classList.contains('open')) return;
+      if (header.contains(e.target)) return;
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+
+    // ===========================
+    // THEME TOGGLE
+    // ===========================
+    const themeToggle = $('#theme-toggle');
+    const root = document.documentElement;
+    const THEME_KEY = 'portfolio-theme';
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute('content', theme === 'light' ? '#f5f8fc' : '#070b14');
+    }
+
+    function getPreferredTheme() {
+      const saved = localStorage.getItem(THEME_KEY);
+      if (saved === 'light' || saved === 'dark') return saved;
+      return 'dark'; // default as requested
+    }
+
+    applyTheme(getPreferredTheme());
+
+    themeToggle.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    });
+
+    // ===========================
+    // FILTERS
+    // ===========================
+    const filterButtons = $$('.filter-btn');
+    const projectCards = $$('.project-card');
+
+    function applyFilter(filter) {
+      projectCards.forEach(card => {
+        const cat = card.dataset.category;
+        const show = filter === 'all' || cat === filter;
+        card.classList.toggle('is-hidden', !show);
+      });
+      filterButtons.forEach(btn => {
+        const active = btn.dataset.filter === filter;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+    });
+
+    // Update counts (in case of edits)
+    function updateCounts() {
+      const all = projectCards.length;
+      const dev = projectCards.filter(c => c.dataset.category === 'dev').length;
+      const sec = projectCards.filter(c => c.dataset.category === 'sec').length;
+      $('#count-all').textContent = `(${all})`;
+      $('#count-dev').textContent = `(${dev})`;
+      $('#count-sec').textContent = `(${sec})`;
+      // also update filter label for all
+      const allBtn = filterButtons.find(b => b.dataset.filter === 'all');
+      if (allBtn) {
+        allBtn.innerHTML = `Tous <span class="filter-count" id="count-all">(${all})</span>`;
+      }
+    }
+    updateCounts();
+    // ===========================
+    // MODAL & GALLERY
+    // ===========================
+    const modal = $('#project-modal');
+    const modalBackdrop = $('#modal-backdrop');
+    const modalClose = $('#modal-close');
+    const modalType = $('#modal-type');
+    const modalTitle = $('#modal-title');
+    const modalDesc = $('#modal-desc');
+    const modalGallery = $('#modal-gallery');
+    const modalDetails = $('#modal-details');
+    const modalTags = $('#modal-tags');
+    const modalWhatsapp = $('#modal-whatsapp');
+    const modalContactLink = $('#modal-contact-link');
+
+    let lastFocusedEl = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function buildGalleryItem(item, projectTitle) {
+      const figure = document.createElement('figure');
+      figure.className = 'gallery-item';
+
+      const media = document.createElement('div');
+      media.className = 'gallery-media';
+
+      const img = document.createElement('img');
+      img.src = item.src;
+      img.alt = item.caption ? `${projectTitle} — ${item.caption}` : `Capture du projet ${projectTitle}`;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+
+      // Harmonisation automatique: détecte portrait/paysage pour adapter l'affichage
+      img.addEventListener('load', () => {
+        if (img.naturalHeight > img.naturalWidth * 1.15) {
+          figure.classList.add('portrait');
+        } else {
+          figure.classList.add('landscape');
+        }
+      });
+
+      // Lightbox au clic
+      media.addEventListener('click', () => openLightbox(item.src, item.caption || projectTitle));
+      media.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(item.src, item.caption || projectTitle);
+        }
+      });
+      media.tabIndex = 0;
+      media.setAttribute('role', 'button');
+      media.setAttribute('aria-label', `Agrandir la capture : ${item.caption || projectTitle}`);
+
+      media.appendChild(img);
+
+      const cap = document.createElement('figcaption');
+      cap.className = 'gallery-caption';
+      cap.innerHTML = '<strong>Preuve :</strong> ' + escapeHtml(item.caption || 'Capture du projet');
+
+      figure.appendChild(media);
+      figure.appendChild(cap);
+      return figure;
+    }
+
+    function openProjectModal(projectId) {
+      const data = PROJECTS[projectId];
+      if (!data) return;
+
+      lastFocusedEl = document.activeElement;
+
+      modalType.textContent = data.type;
+      modalTitle.textContent = data.title;
+      modalDesc.textContent = data.description;
+
+      // Gallery
+      modalGallery.innerHTML = '';
+      if (data.gallery && data.gallery.length) {
+        data.gallery.forEach(item => {
+          modalGallery.appendChild(buildGalleryItem(item, data.title));
+        });
+      } else {
+        modalGallery.innerHTML = '<p style="color:var(--text-muted);">Aucune capture disponible pour ce projet.</p>';
+      }
+
+      // Details
+      modalDetails.innerHTML = '';
+      (data.details || []).forEach(d => {
+        const li = document.createElement('li');
+        li.textContent = d;
+        modalDetails.appendChild(li);
+      });
+
+      // Tags
+      modalTags.innerHTML = '';
+      (data.tags || []).forEach((t, i) => {
+        const span = document.createElement('span');
+        span.className = 'tag' + (i % 3 === 1 ? ' blue' : (i % 3 === 2 ? ' neutral' : ''));
+        span.textContent = t;
+        modalTags.appendChild(span);
+      });
+
+      // WhatsApp link
+      const baseWa = 'https://wa.me/2290194101988?text=';
+      modalWhatsapp.href = baseWa + (data.whatsapp || ('Bonjour%20Fo%C3%A9d%C3%A9ris%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20votre%20projet%20' + encodeURIComponent(data.title) + '.'));
+
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      // Scroll modal panel to top
+      const panel = modal.querySelector('.modal-panel');
+      if (panel) panel.scrollTop = 0;
+
+      // Focus close button for accessibility
+      requestAnimationFrame(() => modalClose.focus({ preventScroll: true }));
+    }
+
+    function closeProjectModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+        lastFocusedEl.focus({ preventScroll: true });
+      }
+    }
+
+    // Open handlers
+    $$('.project-open').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.project;
+        openProjectModal(id);
+      });
+    });
+
+    // Also allow clicking cover image to open modal
+    $$('.project-card .project-cover').forEach(cover => {
+      cover.style.cursor = 'pointer';
+      cover.addEventListener('click', (e) => {
+        if (e.target.closest('.project-open')) return;
+        const card = cover.closest('.project-card');
+        if (card && card.dataset.project) openProjectModal(card.dataset.project);
+      });
+    });
+
+    modalClose.addEventListener('click', closeProjectModal);
+    modalBackdrop.addEventListener('click', closeProjectModal);
+    modalContactLink.addEventListener('click', () => {
+      closeProjectModal();
+    });
+
+    // ===========================
+    // LIGHTBOX
+    // ===========================
+    const lightbox = $('#lightbox');
+    const lightboxImg = $('#lightbox-img');
+    const lightboxCaption = $('#lightbox-caption');
+    const lightboxClose = $('#lightbox-close');
+
+    function openLightbox(src, caption) {
+      lightboxImg.src = src;
+      lightboxImg.alt = caption || 'Aperçu capture';
+      lightboxCaption.textContent = caption || '';
+      lightboxCaption.style.display = caption ? 'block' : 'none';
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      lightboxImg.src = '';
+      // Keep body locked only if project modal is still open
+      if (!modal.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    // Global escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (lightbox.classList.contains('open')) {
+          closeLightbox();
+          return;
+        }
+        if (modal.classList.contains('open')) {
+          closeProjectModal();
+        }
+        if (navLinks.classList.contains('open')) {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+
+    // Prevent modal inner click from closing (safety, backdrop already handles it)
+    $('.modal-panel').addEventListener('click', (e) => e.stopPropagation());
+  </script>
+</body>
+</html>

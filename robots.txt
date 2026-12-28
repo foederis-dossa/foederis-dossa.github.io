@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://foederis-dossa.github.io/portfolio-foederis/sitemap.xml

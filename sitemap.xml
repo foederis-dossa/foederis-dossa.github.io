@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://foederis-dossa.github.io/portfolio-foederis/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-16-18.png</image:loc>
+      <image:caption>WebAuditSec - audit de securite github.com, score 80/100</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-18-35.png</image:loc>
+      <image:caption>WebAuditSec - audit de securite mozilla.org, score 80/100</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-20-41.png</image:loc>
+      <image:caption>SecretGuard - hook pre-commit bloquant une cle API Firebase</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2013-31-09.png</image:loc>
+      <image:caption>Durcissement AppSec GestPro - preuve dans le code source</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/Capture%20d%E2%80%99%C3%A9cran%20du%202026-12-28%2014-04-25.png</image:loc>
+      <image:caption>Audit Pentest OWASP - exploitation SQLi en laboratoire</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%281%29.jpeg</image:loc>
+      <image:caption>GestPro - codes PIN Patron/Employe et RBAC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%282%29.jpeg</image:loc>
+      <image:caption>GestPro - caisse boutique, benefice net et stock critique</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%283%29.jpeg</image:loc>
+      <image:caption>GestPro - recu image et partage WhatsApp</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.18%284%29.jpeg</image:loc>
+      <image:caption>GestPro - bilans et statistiques</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.18.jpeg</image:loc>
+      <image:caption>GestPro - inscription Patron et code de secours maitre</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2012.58.19.jpeg</image:loc>
+      <image:caption>GestPro - securite et codes PIN</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2013.39.16%281%29.jpeg</image:loc>
+      <image:caption>Photo de DOSSA K. Foederis (EL-BARTO) - a propos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://foederis-dossa.github.io/portfolio-foederis/images/WhatsApp%20Image%202026-12-28%20at%2013.39.16.jpeg</image:loc>
+      <image:caption>Portrait de DOSSA K. Foederis (EL-BARTO)</image:caption>
+    </image:image>
+  </url>
+</urlset>
